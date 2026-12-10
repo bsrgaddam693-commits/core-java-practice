@@ -17,7 +17,7 @@ GoldLoan g1=new GoldLoan();
 
 	            System.out.println("Congratulations!! You are Eligible for Gold Loan");
 
-	            double roi = g1.getROI(cibil);
+	            double roi = g1.getROI(cibil, 9.5);
 
 	            System.out.println("Your Rate Of Interest is : " + roi);
 	        }
@@ -31,4 +31,3 @@ GoldLoan g1=new GoldLoan();
 
 	}
 
-}

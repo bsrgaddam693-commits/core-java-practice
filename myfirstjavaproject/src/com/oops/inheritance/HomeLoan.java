@@ -17,7 +17,7 @@ public class HomeLoan extends LoanImpl {
 
 	            System.out.println("Congratulations!! You are Eligible for Home Loan");
 
-	            double roi = h1.getROI(cibil);
+	            double roi = h1.getROI(cibil, 8.0);
 
 	            System.out.println("Your Rate Of Interest is : " + roi);
 	        }

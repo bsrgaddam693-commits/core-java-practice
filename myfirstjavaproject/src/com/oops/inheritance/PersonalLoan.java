@@ -21,7 +21,7 @@ public class PersonalLoan extends LoanImpl {
 
             System.out.println("Congratulations!! You are Eligible for Personal Loan");
 
-            double roi = p1.getROI(cibil);
+            double roi = p1.getROI(cibil, 9.0);
 
             System.out.println("Your Rate Of Interest is : " + roi);
         }

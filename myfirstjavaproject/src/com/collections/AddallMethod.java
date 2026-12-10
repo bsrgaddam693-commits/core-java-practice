@@ -13,17 +13,27 @@ public class AddallMethod {
 		boys.add("Rohit");
 		boys.add("gill");
 		
+		System.out.println(boys);
+		
 		Collection <String> girls=new ArrayList<>();
 		girls.add("Smriti");
 		girls.add("Harman");
 		girls.add("Shreyanka");
+		System.out.println(girls); 
+		
 		
 		Collection <String> players=new ArrayList<>();
 		
+		boys.clear();
+		
 		players.addAll(boys);
+		
 		players.addAll(girls);
 		
 		System.out.println(players);
+		
+		System.out.println(players.contains("Virat"));
+		System.out.println(players.containsAll(boys));
 	}
 
 }

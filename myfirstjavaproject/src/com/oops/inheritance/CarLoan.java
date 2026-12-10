@@ -18,7 +18,7 @@ public class CarLoan extends LoanImpl {
 
 	            System.out.println("Congratulations!! You are Eligible for Car Loan");
 
-	            double roi = l1.getROI(cibil);
+	            double roi = l1.getROI(cibil, 8.5);
 
 	            System.out.println("Your Rate Of Interest is : " + roi);
 	        }
